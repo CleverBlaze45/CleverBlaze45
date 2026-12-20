@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey all, I'm CleverBlaze45 🔧
 
-<!--
-**CleverBlaze45/CleverBlaze45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student · Hungarian & Spanish speaker
 
-Here are some ideas to get you started:
+> Hi there, I'm a data engineer. C++ & Python tinkerer. Conversational Hebrew. Into puzzles and board games. 🌊
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Random fact
+
+- ⚡ I name my servers after Greek gods.
+
+### A few things about me
+
+- 🎯 Interested in CLI design and distributed systems
+- 🔭 Currently building a parser for an obscure format
